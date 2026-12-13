@@ -1,0 +1,17 @@
+{
+  "name": "campus-lost-found-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "失物招领后端 API（Express + MySQL）",
+  "scripts": {
+    "setup": "node setup.js",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.0.1",
+    "mysql2": "^3.11.5"
+  }
+}

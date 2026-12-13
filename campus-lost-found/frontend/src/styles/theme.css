@@ -1,0 +1,141 @@
+@charset "utf-8";
+
+/**
+ * 视觉方向：校园公告栏 + 便利贴
+ * 暖纸底 + 细方格纹，橙代表有人在找，绿代表已经找回。
+ * 签名元素：卡片顶部的半透明胶带、已解决启事上的印章。
+ */
+:root {
+  --lf-paper: #fcf8f2;
+  --lf-paper-deep: #f4ecdf;
+  --lf-surface: #ffffff;
+  --lf-ink: #17233b;
+  --lf-ink-soft: #5f6b83;
+  --lf-ink-faint: #8992a6;
+  --lf-line: #e7dfd2;
+
+  --lf-brand: #ff6a3d;
+  --lf-brand-deep: #dd5529;
+  --lf-brand-soft: #fff1ea;
+  --lf-return: #0fae86;
+  --lf-return-deep: #0a8a6a;
+  --lf-return-soft: #e6f9f2;
+  --lf-accent: #ffd23f;
+  --lf-tape: rgba(255, 222, 122, 0.55);
+
+  --lf-radius: 14px;
+  --lf-radius-lg: 22px;
+  --lf-shadow: 0 2px 0 rgba(23, 35, 59, 0.03), 0 14px 28px -20px rgba(23, 35, 59, 0.45);
+  --lf-shadow-lift: 0 24px 40px -22px rgba(23, 35, 59, 0.42);
+
+  --lf-font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC",
+    system-ui, sans-serif;
+
+  /* Element Plus 语义色跟着走 */
+  --el-color-primary: #ff6a3d;
+  --el-color-primary-light-3: #ff916b;
+  --el-color-primary-light-5: #ffb096;
+  --el-color-primary-light-7: #ffcfc1;
+  --el-color-primary-light-8: #ffdfd5;
+  --el-color-primary-light-9: #ffefea;
+  --el-color-primary-dark-2: #dd5529;
+  --el-color-success: #0fae86;
+  --el-color-success-light-9: #e6f9f2;
+  --el-color-warning: #f5a623;
+  --el-color-danger: #e5484d;
+  --el-font-family: var(--lf-font);
+  --el-text-color-primary: #17233b;
+  --el-text-color-regular: #4c5872;
+  --el-border-color: #e7dfd2;
+  --el-border-color-light: #efe8dd;
+  --el-fill-color-blank: #ffffff;
+  --el-border-radius-base: 10px;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--lf-ink);
+  background-color: var(--lf-paper);
+  background-image: linear-gradient(rgba(23, 35, 59, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 35, 59, 0.032) 1px, transparent 1px);
+  background-size: 30px 30px;
+  font-family: var(--lf-font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--lf-ink);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--lf-accent);
+  color: var(--lf-ink);
+}
+
+:focus-visible {
+  outline: 2px dashed var(--lf-brand);
+  outline-offset: 3px;
+}
+
+/* 胶带：卡片顶部那一小条 */
+.tape {
+  position: absolute;
+  top: -10px;
+  left: 26px;
+  width: 74px;
+  height: 22px;
+  background: var(--lf-tape);
+  transform: rotate(-3deg);
+  border-left: 1px dashed rgba(255, 255, 255, 0.7);
+  border-right: 1px dashed rgba(255, 255, 255, 0.7);
+  box-shadow: 0 2px 6px -4px rgba(23, 35, 59, 0.5);
+  pointer-events: none;
+}
+
+/* 印章：已找回的启事上盖一下 */
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  transform: rotate(-8deg);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
