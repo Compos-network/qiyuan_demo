@@ -1,0 +1,9 @@
+{"question": "A2 代码组的评审更看重什么？", "expected_doc": "01-构元活动手册", "expect_refusal": false}
+{"question": "活动的评审维度和权重是怎么分配的？", "expected_doc": "01-构元活动手册", "expect_refusal": false}
+{"question": "deepseek-chat 和 deepseek-reasoner 应该怎么选？", "expected_doc": "02-DeepSeek-API-实践笔记", "expect_refusal": false}
+{"question": "调用 API 遇到 429 限流应该怎么处理？", "expected_doc": "02-DeepSeek-API-实践笔记", "expect_refusal": false}
+{"question": "为什么 RAG 要把 BM25 和向量检索融合？", "expected_doc": "03-RAG-工程手册", "expect_refusal": false}
+{"question": "RRF 公式里的 k 一般取多少？", "expected_doc": "03-RAG-工程手册", "expect_refusal": false}
+{"question": "复盘文档需要包含哪些部分？", "expected_doc": "04-项目复盘模板", "expect_refusal": false}
+{"question": "这次活动的奖金池总额是多少？", "expected_doc": null, "expect_refusal": true}
+{"question": "火星基地的氧气配方是什么？", "expected_doc": null, "expect_refusal": true, "expect_no_retrieval": true}
